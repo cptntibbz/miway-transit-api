@@ -1,0 +1,17 @@
+
+feeds:
+  miway:
+    name: MiWay
+    description: Mississauga, Ontario, Canada
+    gtfs:
+      static:
+        url: https://www.miapp.ca/GTFS/google_transit.zip
+      rtTripUpdates:
+        url: https://www.miapp.ca/GTFS_RT/TripUpdate/TripUpdates.pb
+
+  gotransit:
+    name: GO Transit
+    description: Ontario, Canada
+    gtfs:
+      static:
+        url: https://assets.metrolinx.com/raw/upload/Documents/Metrolinx/Open%20Data/GO-GTFS.zip
